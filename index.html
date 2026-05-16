@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Childhood Arcade - Play & Win Weekly</title>
+    <meta name="description" content="Compete in classic childhood games, win points, and become the weekly champion!">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="icon">🕹️</span>
+            <h1>Childhood Arcade</h1>
+        </div>
+        <nav class="nav-links">
+            <a href="#" data-link="home">Home</a>
+            <a href="#" data-link="games">Games</a>
+            <a href="#" data-link="leaderboard">Leaderboard</a>
+            <a href="#" data-link="winners">Hall of Fame</a>
+        </nav>
+        <div class="auth-buttons" id="auth-container">
+            <button class="btn btn-outline" data-link="login">Login</button>
+            <button class="btn btn-primary" data-link="register">Register</button>
+        </div>
+        <div class="user-menu hidden" id="user-menu">
+            <span class="points-badge">🏆 <span id="nav-points">0</span> pts</span>
+            <button class="btn btn-outline" data-link="dashboard">Dashboard</button>
+            <button class="btn btn-text" id="logout-btn">Logout</button>
+        </div>
+        <button class="mobile-menu-btn">☰</button>
+    </header>
+
+    <!-- Top AdSense Placeholder -->
+    <div class="ad-placeholder top-ad">
+        <span>Advertisement</span>
+    </div>
+
+    <!-- Main Content Area (SPA Router will inject views here) -->
+    <main id="app-root">
+        <!-- Views will be injected here via JavaScript -->
+    </main>
+
+    <!-- Bottom AdSense Placeholder -->
+    <div class="ad-placeholder bottom-ad">
+        <span>Advertisement</span>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Childhood Arcade</h3>
+                <p>Play. Compete. Win.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Contact Support</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Childhood Arcade. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- App Scripts -->
+    <script src="js/store.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/games.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
